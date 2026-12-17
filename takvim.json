@@ -1,783 +1,785 @@
 {
- "aciklama": "ParçaTıkla Instagram takvimi. Pazartesi, Çarşamba, Cuma: seslendirmeli çizgi video (Reels + hikaye) → videolar. Salı, Perşembe, Cumartesi, Pazar: görsel (gönderi + hikaye) → gorseller. Görev yalnızca gonderiler/<tarih>/ altındaki hazır dosyaları yayınlar.",
- "hesap": {
-  "connector": "instagram",
-  "account": "17841404090218136",
-  "kullanici": "parcatikla"
- },
- "ses": {
-  "voice_id": "N2FBE4YTmkEcLbmsoKSy",
-  "ad": "Ugur Kocaoglu - Clear & Engaging",
-  "model": "eleven_v4"
- },
- "videolar": [
-  {
-   "tarih": "2026-12-12",
-   "slug": "alternator",
-   "baslik": "Alternatör neden arızalanır?",
-   "durum": "yayinlandi",
-   "media_id": "18065840861796012",
-   "caption": "Alternatörün neden arızalanır? 🔧\n\nEn yaygın 5 sebep:\n1. Kömürler aşınır\n2. Rulman dağılır\n3. Diyot ya da konjektör yanar\n4. Kayış gevşer, kayar\n5. Zayıf akü alternatörü yorar\n\nAkü ikaz lambası yanıyorsa ya da farlar kısılıyorsa alternatörünü kontrol ettir.\n\nAlternatör, konjektör, diyot tablası, kömür ve rulman: parcatikla.com\n\n#alternatör #şarjdinamosu #otoyedekparça #konjektör #otoelektrik #parçatıkla"
+  "aciklama": "ParçaTıkla Instagram takvimi. Pazartesi, Çarşamba, Cuma: seslendirmeli çizgi video (Reels + hikaye) → videolar. Salı, Perşembe, Cumartesi, Pazar: görsel (gönderi + hikaye) → gorseller. Görev yalnızca gonderiler/<tarih>/ altındaki hazır dosyaları yayınlar.",
+  "hesap": {
+    "connector": "instagram",
+    "account": "17841404090218136",
+    "kullanici": "parcatikla"
   },
-  {
-   "tarih": "2026-12-14",
-   "slug": "mars-basmiyor",
-   "baslik": "Marş basmıyor: akü mü, marş motoru mu?",
-   "durum": "yayinlandi",
-   "seslendirme": "Kontağı çevirdin, araba çalışmıyor. Akü mü bitti, marş motoru mu arızalı? Sesi dinle, cevap orada. [pause] Bir: Tık tık tık diye seri ses geliyorsa, akü zayıftır. Marş otomatiği çekiyor ama motoru çevirecek güç yok. [pause] İki: Tek bir tık sesi gelip motor dönmüyorsa, şüpheli marş otomatiği ya da marş kömürleridir. [pause] Üç: Marş vınlıyor ama motoru çevirmiyorsa, marş dişlisi kavramıyordur. [pause] Dört: Hiç ses yoksa, önce akü kutup başlarına ve marş rölesine bak. [pause] Marş motoru, otomatik, kömür ve dişli; hepsi Parça Tıkla nokta com'da.",
-   "caption": "Marş basmıyor: akü mü, marş motoru mu? 🔑\n\nCevap çıkan seste:\n1. Tık tık tık: akü zayıf\n2. Tek tık: marş otomatiği ya da kömürler\n3. Vınlıyor ama çevirmiyor: marş dişlisi\n4. Hiç ses yok: kutup başları ve marş rölesi\n\nMarş motoru, marş otomatiği, kömür ve marş dişlisi: parcatikla.com\n\nSenin araban hangi sesi çıkarıyordu?\n\n#marşmotoru #marşotomatiği #otoyedekparça #otoelektrik #parçatıkla",
-   "media_id": "18113996447191022",
-   "story_media_id": "18110353244329231"
+  "ses": {
+    "voice_id": "N2FBE4YTmkEcLbmsoKSy",
+    "ad": "Ugur Kocaoglu - Clear & Engaging",
+    "model": "eleven_v4"
   },
-  {
-   "tarih": "2026-12-16",
-   "slug": "kisin-klima",
-   "baslik": "Kışın klimayı neden çalıştırmalısın?",
-   "durum": "yayinlandi",
-   "media_id": "18180666271459256",
-   "story_media_id": "18102473033655673",
-   "seslendirme": "Kışın klimayı hiç açmıyor musun? Kompresörün için kötü haber. [pause] Bir: Klima gazının içinde yağ dolaşır. Sistem aylarca çalışmazsa keçeler kurur, gaz kaçırmaya başlar. [pause] İki: Kompresör uzun süre yatarsa, ilk çalıştırmada yağsız döner ve aşınır. [pause] Üç: Klima havadaki nemi alır. Buğulanan camı en hızlı klima açar. [pause] Çözüm basit: Kışın da haftada bir kez, on dakika klimayı çalıştır. [pause] Klima kompresörü, kondenser ve kurutucu filtre; Parça Tıkla nokta com'da.",
-   "caption": "Kışın klimayı hiç açmıyor musun? ❄️\n\nKompresörün için kötü haber:\n1. Yağ dolaşmayınca keçeler kurur, gaz kaçar\n2. Uzun süre yatan kompresör ilk çalıştırmada aşınır\n3. Buğulanan camı en hızlı klima açar\n\nÇözüm: kışın da haftada 1 kez, 10 dakika klimayı çalıştır.\n\nKlima kompresörü, kondenser ve kurutucu filtre: parcatikla.com\n\nSen kışın klimayı açıyor musun?\n\n#klimakompresörü #otoklima #otoyedekparça #kışbakımı #parçatıkla"
-  },
-  {
-   "tarih": "2026-12-18",
-   "slug": "kizdirma-bujisi",
-   "baslik": "Dizel soğukta geç çalışıyorsa: kızdırma bujisi",
-   "durum": "hazir",
-   "seslendirme": "Dizel aracın soğuk sabahlarda geç mi çalışıyor? Sebep büyük ihtimalle kızdırma bujisi. [pause] Dizel motorda ateşleme bujisi yoktur. Yakıt, sıkışan havanın ısısıyla yanar. [pause] Motor soğukken bu ısı yetmez. Kızdırma bujisi, yanma odasını birkaç saniyede ısıtır. [pause] Bujilerden biri bozulursa: motor geç çalışır, ilk dakikalarda titrer ve beyaz duman atar. [pause] Gösterge panelindeki sarı spiral ışık yanıp sönüyorsa, kızdırma sistemini kontrol ettir. [pause] Kızdırma bujisi ve ateşleme bujisi çeşitleri; Parça Tıkla nokta com'da.",
-   "caption": "Dizel aracın soğuk sabahlarda geç mi çalışıyor? 🥶\n\nSebep büyük ihtimalle kızdırma bujisi:\n1. Dizelde yakıt, sıkışan havanın ısısıyla yanar\n2. Motor soğukken bu ısıyı kızdırma bujisi tamamlar\n3. Biri bozulursa: geç çalışma, titreme, beyaz duman\n\nGöstergede sarı spiral ışık yanıp sönüyorsa kontrol ettir.\n\nKızdırma bujisi ve ateşleme bujisi: parcatikla.com\n\nSeninki sabahları kaç marşta çalışıyor?\n\n#kızdırmabujisi #dizel #otoyedekparça #kışbakımı #parçatıkla"
-  },
-  {
-   "tarih": "2026-12-21",
-   "slug": "konjektor",
-   "baslik": "Konjektör bozulursa ne olur?",
-   "durum": "hazir",
-   "seslendirme": "Farların bir parlayıp bir kısılıyor mu? Suçlu küçük bir parça olabilir: konjektör. [pause] Konjektör, alternatörün ürettiği voltajı sabit tutar. Aküyü ne az, ne fazla şarj eder. [pause] Bozulup fazla şarj ederse akü kaynar, ampuller sık sık patlar. [pause] Az şarj ederse akü lambası yanar ve akü kısa sürede biter. [pause] Konjektör ve alternatör parçaları; Parça Tıkla nokta com'da.",
-   "sablon": {
-    "baslik": "KONJEKTÖR",
-    "alt": "bozulursa ne olur?",
-    "ikon": "alternator",
-    "kanca": "farlar bir parlıyor, bir kısılıyor",
-    "bolumler": [
-     {
-      "baslik": "Voltajı sabit tutar",
+  "videolar": [
+    {
+      "tarih": "2026-12-12",
+      "slug": "alternator",
+      "baslik": "Alternatör neden arızalanır?",
+      "durum": "yayinlandi",
+      "media_id": "18065840861796012",
+      "caption": "Alternatörün neden arızalanır? 🔧\n\nEn yaygın 5 sebep:\n1. Kömürler aşınır\n2. Rulman dağılır\n3. Diyot ya da konjektör yanar\n4. Kayış gevşer, kayar\n5. Zayıf akü alternatörü yorar\n\nAkü ikaz lambası yanıyorsa ya da farlar kısılıyorsa alternatörünü kontrol ettir.\n\nAlternatör, konjektör, diyot tablası, kömür ve rulman: parcatikla.com\n\n#alternatör #şarjdinamosu #otoyedekparça #konjektör #otoelektrik #parçatıkla"
+    },
+    {
+      "tarih": "2026-12-14",
+      "slug": "mars-basmiyor",
+      "baslik": "Marş basmıyor: akü mü, marş motoru mu?",
+      "durum": "yayinlandi",
+      "seslendirme": "Kontağı çevirdin, araba çalışmıyor. Akü mü bitti, marş motoru mu arızalı? Sesi dinle, cevap orada. [pause] Bir: Tık tık tık diye seri ses geliyorsa, akü zayıftır. Marş otomatiği çekiyor ama motoru çevirecek güç yok. [pause] İki: Tek bir tık sesi gelip motor dönmüyorsa, şüpheli marş otomatiği ya da marş kömürleridir. [pause] Üç: Marş vınlıyor ama motoru çevirmiyorsa, marş dişlisi kavramıyordur. [pause] Dört: Hiç ses yoksa, önce akü kutup başlarına ve marş rölesine bak. [pause] Marş motoru, otomatik, kömür ve dişli; hepsi Parça Tıkla nokta com'da.",
+      "caption": "Marş basmıyor: akü mü, marş motoru mu? 🔑\n\nCevap çıkan seste:\n1. Tık tık tık: akü zayıf\n2. Tek tık: marş otomatiği ya da kömürler\n3. Vınlıyor ama çevirmiyor: marş dişlisi\n4. Hiç ses yok: kutup başları ve marş rölesi\n\nMarş motoru, marş otomatiği, kömür ve marş dişlisi: parcatikla.com\n\nSenin araban hangi sesi çıkarıyordu?\n\n#marşmotoru #marşotomatiği #otoyedekparça #otoelektrik #parçatıkla",
+      "media_id": "18113996447191022",
+      "story_media_id": "18110353244329231"
+    },
+    {
+      "tarih": "2026-12-16",
+      "slug": "kisin-klima",
+      "baslik": "Kışın klimayı neden çalıştırmalısın?",
+      "durum": "yayinlandi",
+      "media_id": "18180666271459256",
+      "story_media_id": "18102473033655673",
+      "seslendirme": "Kışın klimayı hiç açmıyor musun? Kompresörün için kötü haber. [pause] Bir: Klima gazının içinde yağ dolaşır. Sistem aylarca çalışmazsa keçeler kurur, gaz kaçırmaya başlar. [pause] İki: Kompresör uzun süre yatarsa, ilk çalıştırmada yağsız döner ve aşınır. [pause] Üç: Klima havadaki nemi alır. Buğulanan camı en hızlı klima açar. [pause] Çözüm basit: Kışın da haftada bir kez, on dakika klimayı çalıştır. [pause] Klima kompresörü, kondenser ve kurutucu filtre; Parça Tıkla nokta com'da.",
+      "caption": "Kışın klimayı hiç açmıyor musun? ❄️\n\nKompresörün için kötü haber:\n1. Yağ dolaşmayınca keçeler kurur, gaz kaçar\n2. Uzun süre yatan kompresör ilk çalıştırmada aşınır\n3. Buğulanan camı en hızlı klima açar\n\nÇözüm: kışın da haftada 1 kez, 10 dakika klimayı çalıştır.\n\nKlima kompresörü, kondenser ve kurutucu filtre: parcatikla.com\n\nSen kışın klimayı açıyor musun?\n\n#klimakompresörü #otoklima #otoyedekparça #kışbakımı #parçatıkla"
+    },
+    {
+      "tarih": "2026-12-18",
+      "slug": "kizdirma-bujisi",
+      "baslik": "Dizel soğukta geç çalışıyorsa: kızdırma bujisi",
+      "durum": "hazir",
+      "seslendirme": "Dizel aracın soğuk sabahlarda geç mi çalışıyor? Sebep büyük ihtimalle kızdırma bujisi. [pause] Dizel motorda ateşleme bujisi yoktur. Yakıt, sıkışan havanın ısısıyla yanar. [pause] Motor soğukken bu ısı yetmez. Kızdırma bujisi, yanma odasını birkaç saniyede ısıtır. [pause] Bujilerden biri bozulursa: motor geç çalışır, ilk dakikalarda titrer ve beyaz duman atar. [pause] Gösterge panelindeki sarı spiral ışık yanıp sönüyorsa, kızdırma sistemini kontrol ettir. [pause] Kızdırma bujisi ve ateşleme bujisi çeşitleri; Parça Tıkla nokta com'da.",
+      "caption": "Dizel aracın soğuk sabahlarda geç mi çalışıyor? 🥶\n\nSebep büyük ihtimalle kızdırma bujisi:\n1. Dizelde yakıt, sıkışan havanın ısısıyla yanar\n2. Motor soğukken bu ısıyı kızdırma bujisi tamamlar\n3. Biri bozulursa: geç çalışma, titreme, beyaz duman\n\nGöstergede sarı spiral ışık yanıp sönüyorsa kontrol ettir.\n\nKızdırma bujisi ve ateşleme bujisi: parcatikla.com\n\nSeninki sabahları kaç marşta çalışıyor?\n\n#kızdırmabujisi #dizel #otoyedekparça #kışbakımı #parçatıkla"
+    },
+    {
+      "tarih": "2026-12-21",
+      "slug": "konjektor",
+      "baslik": "Konjektör bozulursa ne olur?",
+      "durum": "hazir",
+      "seslendirme": "Farların bir parlayıp bir kısılıyor mu? Suçlu küçük bir parça olabilir: konjektör. [pause] Konjektör, alternatörün ürettiği voltajı sabit tutar. Aküyü ne az, ne fazla şarj eder. [pause] Bozulup fazla şarj ederse akü kaynar, ampuller sık sık patlar. [pause] Az şarj ederse akü lambası yanar ve akü kısa sürede biter. [pause] Konjektör ve alternatör parçaları; Parça Tıkla nokta com'da.",
+      "sablon": {
+        "baslik": "KONJEKTÖR",
+        "alt": "bozulursa ne olur?",
+        "ikon": "alternator",
+        "kanca": "farlar bir parlıyor, bir kısılıyor",
+        "bolumler": [
+          {
+            "baslik": "Voltajı sabit tutar",
+            "ikon": "alternator",
+            "vurgu": "yesil",
+            "etiket": "ne az, ne fazla şarj",
+            "metin": "Alternatörün ürettiği voltajı\ndengeler, aküyü korur."
+          },
+          {
+            "baslik": "Fazla şarj ederse",
+            "ikon": "aku",
+            "vurgu": "kirmizi",
+            "etiket": "akü kaynar",
+            "metin": "Akü kaynar,\nampuller sık sık patlar."
+          },
+          {
+            "baslik": "Az şarj ederse",
+            "ikon": "lamba",
+            "vurgu": "kirmizi",
+            "etiket": "akü biter",
+            "metin": "Akü lambası yanar,\nakü kısa sürede biter."
+          }
+        ],
+        "kapanis": {
+          "baslik": "Konjektör belirtileri",
+          "maddeler": [
+            "Farlar parlayıp kısılıyor",
+            "Ampuller sık patlıyor",
+            "Akü lambası yanıyor"
+          ]
+        }
+      },
+      "caption": "Konjektör bozulursa ne olur? 💡\n\n1. Voltajı sabit tutar\n2. Fazla şarj ederse\n3. Az şarj ederse\n\nKonjektör ve alternatör parçaları: parcatikla.com\n\nSenin farların hiç böyle yaptı mı?\n\n#konjektör #alternatör #otoelektrik #otoyedekparça #parçatıkla"
+    },
+    {
+      "tarih": "2026-12-23",
+      "slug": "fan-rezistansi",
+      "baslik": "Kalorifer sadece son kademede mi üflüyor?",
+      "durum": "hazir",
+      "seslendirme": "Kalorifer fanın sadece son kademede mi çalışıyor? Sebep büyük ihtimalle fan rezistansı. [pause] Rezistans, fan motoruna giden akımı düşürerek düşük kademeleri sağlar. [pause] Yandığında düşük kademeler çalışmaz. Yalnızca rezistanstan geçmeyen son kademe üfler. [pause] Fan hiçbir kademede dönmüyorsa, sigortaya ve fan motoruna bakılır. [pause] Fan rezistansı ve kalorifer motoru; Parça Tıkla nokta com'da.",
+      "sablon": {
+        "baslik": "KALORİFER FANI",
+        "alt": "sadece son kademede mi?",
+        "ikon": "kalorifer",
+        "kanca": "sebep: fan rezistansı",
+        "bolumler": [
+          {
+            "baslik": "Rezistans ne yapar?",
+            "ikon": "rezistans",
+            "vurgu": "turuncu",
+            "etiket": "akımı düşürür",
+            "metin": "Fan motoruna giden akımı\ndüşürür, düşük kademeleri sağlar."
+          },
+          {
+            "baslik": "Rezistans yanarsa",
+            "ikon": "fan",
+            "vurgu": "kirmizi",
+            "etiket": "yalnızca son kademe",
+            "metin": "Düşük kademeler çalışmaz;\nsadece son kademe üfler."
+          },
+          {
+            "baslik": "Fan hiç dönmüyorsa",
+            "ikon": "sigorta",
+            "vurgu": "kirmizi",
+            "etiket": "sigorta ve fan motoru",
+            "metin": "Önce sigortaya,\nsonra fan motoruna bakılır."
+          }
+        ],
+        "kapanis": {
+          "baslik": "Kalorifer fanı",
+          "maddeler": [
+            "Sadece son kademe: rezistans",
+            "Hiç dönmüyor: sigorta",
+            "Sigorta sağlam: fan motoru"
+          ]
+        }
+      },
+      "caption": "Kalorifer sadece son kademede mi üflüyor? 🌬️\n\n1. Rezistans ne yapar?\n2. Rezistans yanarsa\n3. Fan hiç dönmüyorsa\n\nFan rezistansı ve kalorifer motoru: parcatikla.com\n\nSeninki kaçıncı kademede çalışıyor?\n\n#fanrezistansı #kalorifer #kışbakımı #otoyedekparça #parçatıkla"
+    },
+    {
+      "tarih": "2026-12-25",
+      "slug": "buji-rengi",
+      "baslik": "Bujinin rengi motoru anlatır",
+      "durum": "hazir",
+      "seslendirme": "Bujiyi söktüğünde rengine bak. Motorun hakkında çok şey söyler. [pause] Açık kahverengi ya da gri: Yanma sağlıklı, her şey yolunda. [pause] Kuru siyah kurum: Karışım zengin ya da hava filtresi tıkalı. [pause] Yağlı ve ıslak siyah: Yanma odasına yağ giriyor demektir. [pause] Ateşleme bujisi çeşitleri; Parça Tıkla nokta com'da.",
+      "sablon": {
+        "baslik": "BUJİNİN RENGİ",
+        "alt": "motoru anlatır",
+        "ikon": "buji",
+        "kanca": "söktüğünde rengine bak",
+        "bolumler": [
+          {
+            "baslik": "Açık kahverengi ya da gri",
+            "ikon": "buji",
+            "vurgu": "yesil",
+            "etiket": "her şey yolunda",
+            "metin": "Yanma sağlıklı."
+          },
+          {
+            "baslik": "Kuru siyah kurum",
+            "ikon": "buji",
+            "vurgu": "kirmizi",
+            "etiket": "zengin karışım",
+            "metin": "Karışım zengin ya da\nhava filtresi tıkalı."
+          },
+          {
+            "baslik": "Yağlı, ıslak siyah",
+            "ikon": "yag",
+            "vurgu": "kirmizi",
+            "etiket": "yağ yakıyor",
+            "metin": "Yanma odasına\nyağ giriyor demektir."
+          }
+        ],
+        "kapanis": {
+          "baslik": "Buji ne diyor?",
+          "maddeler": [
+            "Kahverengi, gri: sağlıklı",
+            "Kuru siyah: zengin karışım",
+            "Yağlı siyah: yağ yakıyor"
+          ]
+        }
+      },
+      "caption": "Bujinin rengi motoru anlatır 🔍\n\n1. Açık kahverengi ya da gri\n2. Kuru siyah kurum\n3. Yağlı, ıslak siyah\n\nAteşleme bujisi çeşitleri: parcatikla.com\n\nSenin bujilerin ne renk çıktı?\n\n#buji #ateşlemebujisi #motorbakımı #otoyedekparça #parçatıkla"
+    },
+    {
+      "tarih": "2026-12-28",
+      "slug": "fan-donmuyor",
+      "baslik": "Hararet yükseliyor, fan dönmüyor: 3 şüpheli",
+      "durum": "hazir",
+      "seslendirme": "Trafikte hararet yükseliyor ama fan devreye girmiyor mu? Üç şüpheli var. [pause] Bir: Fan müşürü. Suyun sıcaklığını ölçer ve fana çalış komutunu verir. [pause] İki: Fan rölesi ya da sigortası. Komut gelse de akım fana ulaşmaz. [pause] Üç: Fan motorunun kendisi. Kömürleri biter ya da sargısı yanar. [pause] Fan müşürü, röle ve fan motoru; Parça Tıkla nokta com'da.",
+      "sablon": {
+        "baslik": "HARARET YÜKSELİYOR",
+        "alt": "fan neden dönmüyor?",
+        "ikon": "termometre",
+        "kanca": "üç şüpheli var",
+        "bolumler": [
+          {
+            "baslik": "Fan müşürü",
+            "ikon": "musur",
+            "vurgu": "kirmizi",
+            "etiket": "komutu veren parça",
+            "metin": "Suyun sıcaklığını ölçer,\nfana çalış komutunu verir."
+          },
+          {
+            "baslik": "Fan rölesi ya da sigortası",
+            "ikon": "role",
+            "vurgu": "kirmizi",
+            "etiket": "akım ulaşmıyor",
+            "metin": "Komut gelse de\nakım fana ulaşmaz."
+          },
+          {
+            "baslik": "Fan motoru",
+            "ikon": "fan",
+            "vurgu": "kirmizi",
+            "etiket": "kömür ya da sargı",
+            "metin": "Kömürleri biter\nya da sargısı yanar."
+          }
+        ],
+        "kapanis": {
+          "baslik": "Fan dönmüyorsa",
+          "maddeler": [
+            "Fan müşürü",
+            "Fan rölesi, sigortası",
+            "Fan motoru"
+          ]
+        }
+      },
+      "caption": "Hararet yükseliyor, fan dönmüyor: 3 şüpheli 🌡️\n\n1. Fan müşürü\n2. Fan rölesi ya da sigortası\n3. Fan motoru\n\nFan müşürü, röle ve fan motoru: parcatikla.com\n\nSende hangisi çıkmıştı?\n\n#hararet #fanmüşürü #fanmotoru #otoyedekparça #parçatıkla"
+    },
+    {
+      "tarih": "2026-12-30",
+      "slug": "cam-inmiyor",
+      "baslik": "Cam inmiyor: motor mu, anahtar mı?",
+      "durum": "hazir",
+      "seslendirme": "Elektrikli cam inip kalkmıyor mu? Motor mu bozuk, anahtar mı? Böyle anlarsın. [pause] Düğmeye basınca kapıdan hiç ses gelmiyorsa, önce sigortaya ve cam anahtarına bak. [pause] Ses geliyor ama cam hareket etmiyorsa, sorun cam kaldırma motorunda ya da mekanizmasındadır. [pause] Cam yavaş ve zorlanarak kalkıyorsa, motor yorulmuş ya da fitiller kurumuştur. [pause] Cam kaldırma motoru ve cam anahtarı; Parça Tıkla nokta com'da.",
+      "sablon": {
+        "baslik": "CAM İNMİYOR",
+        "alt": "motor mu, anahtar mı?",
+        "ikon": "cam",
+        "kanca": "böyle anlarsın",
+        "bolumler": [
+          {
+            "baslik": "Hiç ses yoksa",
+            "ikon": "dugme",
+            "vurgu": "kirmizi",
+            "etiket": "sigorta ve cam anahtarı",
+            "metin": "Önce sigortaya ve\ncam anahtarına bak."
+          },
+          {
+            "baslik": "Ses var, cam oynamıyor",
+            "ikon": "disli",
+            "vurgu": "kirmizi",
+            "etiket": "motor ya da mekanizma",
+            "metin": "Sorun cam kaldırma motorunda\nya da mekanizmasında."
+          },
+          {
+            "baslik": "Yavaş ve zorlanıyorsa",
+            "ikon": "cam",
+            "vurgu": "turuncu",
+            "etiket": "motor yorgun, fitil kuru",
+            "metin": "Motor yorulmuş ya da\nfitiller kurumuştur."
+          }
+        ],
+        "kapanis": {
+          "baslik": "Cam inmiyorsa",
+          "maddeler": [
+            "Ses yok: sigorta, anahtar",
+            "Ses var: motor, mekanizma",
+            "Yavaş: motor ya da fitil"
+          ]
+        }
+      },
+      "caption": "Cam inmiyor: motor mu, anahtar mı? 🪟\n\n1. Hiç ses yoksa\n2. Ses var, cam oynamıyor\n3. Yavaş ve zorlanıyorsa\n\nCam kaldırma motoru ve cam anahtarı: parcatikla.com\n\nSeninki ses çıkarıyor mu?\n\n#camkaldırmamotoru #camanahtarı #otoelektrik #otoyedekparça #parçatıkla"
+    },
+    {
+      "tarih": "2027-01-01",
+      "slug": "role-nedir",
+      "baslik": "Röle nedir, ne işe yarar?",
+      "durum": "hazir",
+      "seslendirme": "Arabanda onlarca röle var. Peki bu küçük kutu ne işe yarar? [pause] Röle, elektrikli bir anahtardır. Küçük bir akımla büyük bir akımı açıp kapatır. [pause] Böylece far, korna, fan ve marş gibi yüksek akım çeken parçalar, ince kablolu düğmelerle güvenle çalışır. [pause] Röle bozulursa bağlı olduğu parça hiç çalışmaz, ya da kontak kapalıyken bile çalışmaya devam eder. [pause] Röle çeşitleri; Parça Tıkla nokta com'da.",
+      "sablon": {
+        "baslik": "RÖLE",
+        "alt": "bu küçük kutu ne işe yarar?",
+        "ikon": "role",
+        "kanca": "arabanda onlarcası var",
+        "bolumler": [
+          {
+            "baslik": "Elektrikli bir anahtar",
+            "ikon": "role",
+            "vurgu": "turuncu",
+            "etiket": "küçük akım, büyük akım",
+            "metin": "Küçük bir akımla büyük\nbir akımı açıp kapatır."
+          },
+          {
+            "baslik": "Neden gerekli?",
+            "ikon": "korna",
+            "vurgu": "yesil",
+            "etiket": "far, korna, fan, marş",
+            "metin": "Yüksek akım çeken parçalar\nince kablolu düğmeyle çalışır."
+          },
+          {
+            "baslik": "Bozulursa",
+            "ikon": "uyari",
+            "vurgu": "kirmizi",
+            "etiket": "hiç çalışmaz ya da hiç durmaz",
+            "metin": "Parça çalışmaz ya da kontak\nkapalıyken bile çalışır."
+          }
+        ],
+        "kapanis": {
+          "baslik": "Röle",
+          "maddeler": [
+            "Elektrikli anahtar",
+            "Düğmeleri ve kabloları korur",
+            "Bozulunca parça çalışmaz"
+          ]
+        }
+      },
+      "caption": "Röle nedir, ne işe yarar? ⚡\n\n1. Elektrikli bir anahtar\n2. Neden gerekli?\n3. Bozulursa\n\nRöle çeşitleri: parcatikla.com\n\nHiç röle değiştirdin mi?\n\n#röle #otoelektrik #arıza #otoyedekparça #parçatıkla"
+    },
+    {
+      "tarih": "2027-01-04",
+      "slug": "silecek-motoru",
+      "baslik": "Silecek motoru arıza belirtileri",
+      "durum": "hazir",
+      "seslendirme": "Yağmurda silecekler yarı yolda mı kalıyor? Silecek motorun sinyal veriyor olabilir. [pause] Bir: Silecekler normalden yavaş çalışıyorsa, motor zayıflamıştır. [pause] İki: Tek kademede çalışıp diğerinde çalışmıyorsa, motorun sargısı ya da silecek kolu anahtarı arızalıdır. [pause] Üç: Kapatınca yerine dönmüyor, camın ortasında kalıyorsa, park kontağı bozulmuştur. [pause] Silecek motoru ve mekanizması; Parça Tıkla nokta com'da.",
+      "sablon": {
+        "baslik": "SİLECEK MOTORU",
+        "alt": "arıza belirtileri",
+        "ikon": "silecek",
+        "kanca": "silecekler yarı yolda mı kalıyor?",
+        "bolumler": [
+          {
+            "baslik": "Yavaş çalışıyorsa",
+            "ikon": "silecek",
+            "vurgu": "turuncu",
+            "etiket": "motor zayıflamış",
+            "metin": "Silecekler normalden\nyavaş çalışır."
+          },
+          {
+            "baslik": "Tek kademe çalışıyorsa",
+            "ikon": "dugme",
+            "vurgu": "kirmizi",
+            "etiket": "sargı ya da kol anahtarı",
+            "metin": "Motorun sargısı ya da\nsilecek kolu anahtarı arızalı."
+          },
+          {
+            "baslik": "Camın ortasında kalıyorsa",
+            "ikon": "silecek",
+            "vurgu": "kirmizi",
+            "etiket": "park kontağı bozuk",
+            "metin": "Kapatınca yerine dönmüyorsa\npark kontağı bozulmuştur."
+          }
+        ],
+        "kapanis": {
+          "baslik": "Silecek motoru",
+          "maddeler": [
+            "Yavaş çalışma",
+            "Tek kademe çalışma",
+            "Yerine dönmeme"
+          ]
+        }
+      },
+      "caption": "Silecek motoru arıza belirtileri 🌧️\n\n1. Yavaş çalışıyorsa\n2. Tek kademe çalışıyorsa\n3. Camın ortasında kalıyorsa\n\nSilecek motoru ve mekanizması: parcatikla.com\n\nSeninkiler yerine dönüyor mu?\n\n#silecekmotoru #silecek #kışbakımı #otoyedekparça #parçatıkla"
+    },
+    {
+      "tarih": "2027-01-06",
+      "slug": "yag-lambasi",
+      "baslik": "Yağ lambası yanarsa: dur",
+      "durum": "hazir",
+      "seslendirme": "Yağ lambası yandı. Devam mı etmeli, durmalı mı? Cevap net: Dur. [pause] Yağ müşürü, motordaki yağ basıncını ölçer. Basınç düşünce lambayı yakar. [pause] Önce motoru durdur ve yağ seviyesine bak. Yağ eksikse tamamla. [pause] Seviye normal ama lamba hâlâ yanıyorsa, müşür arızalı olabilir. Yine de basıncı ölçtürmeden yola çıkma. [pause] Yağ müşürü çeşitleri; Parça Tıkla nokta com'da.",
+      "sablon": {
+        "baslik": "YAĞ LAMBASI YANDI",
+        "alt": "devam mı, dur mu?",
+        "ikon": "yag",
+        "kanca": "cevap net: dur",
+        "bolumler": [
+          {
+            "baslik": "Yağ müşürü ne yapar?",
+            "ikon": "musur",
+            "vurgu": "turuncu",
+            "etiket": "yağ basıncını ölçer",
+            "metin": "Basınç düşünce\nlambayı yakar."
+          },
+          {
+            "baslik": "Önce motoru durdur",
+            "ikon": "yag",
+            "vurgu": "kirmizi",
+            "etiket": "yağ seviyesine bak",
+            "metin": "Yağ eksikse tamamla."
+          },
+          {
+            "baslik": "Seviye normalse",
+            "ikon": "uyari",
+            "vurgu": "kirmizi",
+            "etiket": "müşür arızalı olabilir",
+            "metin": "Yine de basıncı ölçtürmeden\nyola çıkma."
+          }
+        ],
+        "kapanis": {
+          "baslik": "Yağ lambası yanarsa",
+          "maddeler": [
+            "Motoru durdur",
+            "Yağ seviyesine bak",
+            "Basıncı ölçtür"
+          ]
+        }
+      },
+      "caption": "Yağ lambası yanarsa: dur 🛑\n\n1. Yağ müşürü ne yapar?\n2. Önce motoru durdur\n3. Seviye normalse\n\nYağ müşürü çeşitleri: parcatikla.com\n\nYağ lamban hiç yandı mı?\n\n#yağmüşürü #yağlambası #motorbakımı #otoyedekparça #parçatıkla"
+    },
+    {
+      "tarih": "2027-01-08",
+      "slug": "sintine-pompasi",
+      "baslik": "Sintine pompası ve şamandıra nasıl çalışır?",
+      "durum": "hazir",
+      "seslendirme": "Teknende sintine pompası sessizce çalışır. Ama bozulursa, iş ciddileşir. [pause] Sintine pompası, teknenin dibinde biriken suyu dışarı atar. [pause] Şamandıra, su yükselince pompayı kendiliğinden çalıştırır. Sen teknede olmasan bile. [pause] Sezon başında şamandırayı elle kaldır. Pompa çalışmıyorsa sigortaya, kabloya ve pompanın kendisine bak. [pause] Sintine pompası ve şamandıra; Parça Tıkla nokta com'da.",
+      "sablon": {
+        "baslik": "SİNTİNE POMPASI",
+        "alt": "teknenin sessiz bekçisi",
+        "ikon": "tekne",
+        "kanca": "bozulursa iş ciddileşir",
+        "bolumler": [
+          {
+            "baslik": "Biriken suyu dışarı atar",
+            "ikon": "pompa",
+            "vurgu": "turuncu",
+            "etiket": "sintine pompası",
+            "metin": "Teknenin dibinde biriken\nsuyu dışarı atar."
+          },
+          {
+            "baslik": "Şamandıra pompayı çalıştırır",
+            "ikon": "samandira",
+            "vurgu": "yesil",
+            "etiket": "sen teknede olmasan bile",
+            "metin": "Su yükselince pompa\nkendiliğinden devreye girer."
+          },
+          {
+            "baslik": "Sezon başında dene",
+            "ikon": "sigorta",
+            "vurgu": "kirmizi",
+            "etiket": "sigorta, kablo, pompa",
+            "metin": "Şamandırayı elle kaldır;\nçalışmıyorsa sırayla bak."
+          }
+        ],
+        "kapanis": {
+          "baslik": "Sintine kontrolü",
+          "maddeler": [
+            "Şamandırayı elle kaldır",
+            "Sigorta ve kabloya bak",
+            "Pompayı dene"
+          ]
+        }
+      },
+      "caption": "Sintine pompası ve şamandıra nasıl çalışır? ⛵\n\n1. Biriken suyu dışarı atar\n2. Şamandıra pompayı çalıştırır\n3. Sezon başında dene\n\nSintine pompası ve şamandıra: parcatikla.com\n\nSezon başında kontrol ediyor musun?\n\n#sintinepompası #marin #tekne #otoyedekparça #parçatıkla"
+    }
+  ],
+  "konu_havuzu": [
+    "Konjektör bozulursa ne olur? (alternatör grubu)",
+    "Diyot tablası ne işe yarar?",
+    "Marş otomatiği nasıl çalışır?",
+    "Klima soğutmuyor: kompresör mü, gaz mı, kondenser mi?",
+    "Kurutucu filtre (drier) neden değişir?",
+    "Hararet müşürü ve fan müşürü: fan neden devreye girmiyor?",
+    "Yağ müşürü lambası yanarsa ne yapmalı?",
+    "Fren müşürü bozulursa stop lambaları",
+    "Ateşleme bujisi ne zaman değişir? Bujinin rengi ne söyler?",
+    "Kalorifer ısıtmıyor: radyatör mü, motor mu, rezistans mı?",
+    "Fan rezistansı: kalorifer neden sadece son kademede çalışır?",
+    "Cam kaldırma motoru mu, anahtarı mı?",
+    "Silecek motoru ve mekanizması arıza belirtileri",
+    "Röle nedir, nasıl test edilir?",
+    "Korna neden ötmez?",
+    "Far buğulanması ve far camı",
+    "Sis lambası ne zaman kullanılır?",
+    "Park sensörü nasıl çalışır?",
+    "Motor radyatörü tıkanma belirtileri",
+    "Marin: sintine pompası ve şamandıra nasıl çalışır?",
+    "Marin akü ile oto aküsünün farkı",
+    "Marin: hidrofor neden sürekli devreye girer?",
+    "Akü: Ah ve CCA ne demek?"
+  ],
+  "gorseller": [
+    {
+      "tarih": "2026-12-13",
+      "slug": "alternator-grubu",
+      "tur": "kategori",
+      "kicker": "KATEGORİ",
+      "baslik": "Alternatör Grubu",
       "ikon": "alternator",
-      "vurgu": "yesil",
-      "etiket": "ne az, ne fazla şarj",
-      "metin": "Alternatörün ürettiği voltajı\ndengeler, aküyü korur."
-     },
-     {
-      "baslik": "Fazla şarj ederse",
+      "maddeler": [
+        "Alternatör",
+        "Konjektör",
+        "Diyot tablası",
+        "Rotor",
+        "Statör",
+        "Kasnak",
+        "Kömür ve yuvası"
+      ],
+      "tema": "koyu",
+      "durum": "yayinlandi",
+      "media_id": "18108088496645383",
+      "story_media_id": "17959100913286438",
+      "caption": "Alternatör Grubu 🔧\n\nBu grupta neler var?\n• Alternatör\n• Konjektör\n• Diyot tablası\n• Rotor\n• Statör\n• Kasnak\n• Kömür ve yuvası\n\nHepsi parcatikla.com'da.\n\nSende en son hangisi değişti?\n\n#alternatör #şarjdinamosu #otoyedekparça #parçatıkla"
+    },
+    {
+      "tarih": "2026-12-15",
+      "slug": "aku-lambasi",
+      "tur": "ipucu",
+      "kicker": "BİLİYOR MUYDUN?",
+      "baslik": "Akü lambası yandıysa",
       "ikon": "aku",
-      "vurgu": "kirmizi",
-      "etiket": "akü kaynar",
-      "metin": "Akü kaynar,\nampuller sık sık patlar."
-     },
-     {
-      "baslik": "Az şarj ederse",
-      "ikon": "lamba",
-      "vurgu": "kirmizi",
-      "etiket": "akü biter",
-      "metin": "Akü lambası yanar,\nakü kısa sürede biter."
-     }
-    ],
-    "kapanis": {
-     "baslik": "Konjektör belirtileri",
-     "maddeler": [
-      "Farlar parlayıp kısılıyor",
-      "Ampuller sık patlıyor",
-      "Akü lambası yanıyor"
-     ]
-    }
-   },
-   "caption": "Konjektör bozulursa ne olur? 💡\n\n1. Voltajı sabit tutar\n2. Fazla şarj ederse\n3. Az şarj ederse\n\nKonjektör ve alternatör parçaları: parcatikla.com\n\nSenin farların hiç böyle yaptı mı?\n\n#konjektör #alternatör #otoelektrik #otoyedekparça #parçatıkla"
-  },
-  {
-   "tarih": "2026-12-23",
-   "slug": "fan-rezistansi",
-   "baslik": "Kalorifer sadece son kademede mi üflüyor?",
-   "durum": "hazir",
-   "seslendirme": "Kalorifer fanın sadece son kademede mi çalışıyor? Sebep büyük ihtimalle fan rezistansı. [pause] Rezistans, fan motoruna giden akımı düşürerek düşük kademeleri sağlar. [pause] Yandığında düşük kademeler çalışmaz. Yalnızca rezistanstan geçmeyen son kademe üfler. [pause] Fan hiçbir kademede dönmüyorsa, sigortaya ve fan motoruna bakılır. [pause] Fan rezistansı ve kalorifer motoru; Parça Tıkla nokta com'da.",
-   "sablon": {
-    "baslik": "KALORİFER FANI",
-    "alt": "sadece son kademede mi?",
-    "ikon": "kalorifer",
-    "kanca": "sebep: fan rezistansı",
-    "bolumler": [
-     {
-      "baslik": "Rezistans ne yapar?",
-      "ikon": "rezistans",
-      "vurgu": "turuncu",
-      "etiket": "akımı düşürür",
-      "metin": "Fan motoruna giden akımı\ndüşürür, düşük kademeleri sağlar."
-     },
-     {
-      "baslik": "Rezistans yanarsa",
-      "ikon": "fan",
-      "vurgu": "kirmizi",
-      "etiket": "yalnızca son kademe",
-      "metin": "Düşük kademeler çalışmaz;\nsadece son kademe üfler."
-     },
-     {
-      "baslik": "Fan hiç dönmüyorsa",
-      "ikon": "sigorta",
-      "vurgu": "kirmizi",
-      "etiket": "sigorta ve fan motoru",
-      "metin": "Önce sigortaya,\nsonra fan motoruna bakılır."
-     }
-    ],
-    "kapanis": {
-     "baslik": "Kalorifer fanı",
-     "maddeler": [
-      "Sadece son kademe: rezistans",
-      "Hiç dönmüyor: sigorta",
-      "Sigorta sağlam: fan motoru"
-     ]
-    }
-   },
-   "caption": "Kalorifer sadece son kademede mi üflüyor? 🌬️\n\n1. Rezistans ne yapar?\n2. Rezistans yanarsa\n3. Fan hiç dönmüyorsa\n\nFan rezistansı ve kalorifer motoru: parcatikla.com\n\nSeninki kaçıncı kademede çalışıyor?\n\n#fanrezistansı #kalorifer #kışbakımı #otoyedekparça #parçatıkla"
-  },
-  {
-   "tarih": "2026-12-25",
-   "slug": "buji-rengi",
-   "baslik": "Bujinin rengi motoru anlatır",
-   "durum": "hazir",
-   "seslendirme": "Bujiyi söktüğünde rengine bak. Motorun hakkında çok şey söyler. [pause] Açık kahverengi ya da gri: Yanma sağlıklı, her şey yolunda. [pause] Kuru siyah kurum: Karışım zengin ya da hava filtresi tıkalı. [pause] Yağlı ve ıslak siyah: Yanma odasına yağ giriyor demektir. [pause] Ateşleme bujisi çeşitleri; Parça Tıkla nokta com'da.",
-   "sablon": {
-    "baslik": "BUJİNİN RENGİ",
-    "alt": "motoru anlatır",
-    "ikon": "buji",
-    "kanca": "söktüğünde rengine bak",
-    "bolumler": [
-     {
-      "baslik": "Açık kahverengi ya da gri",
-      "ikon": "buji",
-      "vurgu": "yesil",
-      "etiket": "her şey yolunda",
-      "metin": "Yanma sağlıklı."
-     },
-     {
-      "baslik": "Kuru siyah kurum",
-      "ikon": "buji",
-      "vurgu": "kirmizi",
-      "etiket": "zengin karışım",
-      "metin": "Karışım zengin ya da\nhava filtresi tıkalı."
-     },
-     {
-      "baslik": "Yağlı, ıslak siyah",
-      "ikon": "yag",
-      "vurgu": "kirmizi",
-      "etiket": "yağ yakıyor",
-      "metin": "Yanma odasına\nyağ giriyor demektir."
-     }
-    ],
-    "kapanis": {
-     "baslik": "Buji ne diyor?",
-     "maddeler": [
-      "Kahverengi, gri: sağlıklı",
-      "Kuru siyah: zengin karışım",
-      "Yağlı siyah: yağ yakıyor"
-     ]
-    }
-   },
-   "caption": "Bujinin rengi motoru anlatır 🔍\n\n1. Açık kahverengi ya da gri\n2. Kuru siyah kurum\n3. Yağlı, ıslak siyah\n\nAteşleme bujisi çeşitleri: parcatikla.com\n\nSenin bujilerin ne renk çıktı?\n\n#buji #ateşlemebujisi #motorbakımı #otoyedekparça #parçatıkla"
-  },
-  {
-   "tarih": "2026-12-28",
-   "slug": "fan-donmuyor",
-   "baslik": "Hararet yükseliyor, fan dönmüyor: 3 şüpheli",
-   "durum": "hazir",
-   "seslendirme": "Trafikte hararet yükseliyor ama fan devreye girmiyor mu? Üç şüpheli var. [pause] Bir: Fan müşürü. Suyun sıcaklığını ölçer ve fana çalış komutunu verir. [pause] İki: Fan rölesi ya da sigortası. Komut gelse de akım fana ulaşmaz. [pause] Üç: Fan motorunun kendisi. Kömürleri biter ya da sargısı yanar. [pause] Fan müşürü, röle ve fan motoru; Parça Tıkla nokta com'da.",
-   "sablon": {
-    "baslik": "HARARET YÜKSELİYOR",
-    "alt": "fan neden dönmüyor?",
-    "ikon": "termometre",
-    "kanca": "üç şüpheli var",
-    "bolumler": [
-     {
-      "baslik": "Fan müşürü",
-      "ikon": "musur",
-      "vurgu": "kirmizi",
-      "etiket": "komutu veren parça",
-      "metin": "Suyun sıcaklığını ölçer,\nfana çalış komutunu verir."
-     },
-     {
-      "baslik": "Fan rölesi ya da sigortası",
-      "ikon": "role",
-      "vurgu": "kirmizi",
-      "etiket": "akım ulaşmıyor",
-      "metin": "Komut gelse de\nakım fana ulaşmaz."
-     },
-     {
-      "baslik": "Fan motoru",
-      "ikon": "fan",
-      "vurgu": "kirmizi",
-      "etiket": "kömür ya da sargı",
-      "metin": "Kömürleri biter\nya da sargısı yanar."
-     }
-    ],
-    "kapanis": {
-     "baslik": "Fan dönmüyorsa",
-     "maddeler": [
-      "Fan müşürü",
-      "Fan rölesi, sigortası",
-      "Fan motoru"
-     ]
-    }
-   },
-   "caption": "Hararet yükseliyor, fan dönmüyor: 3 şüpheli 🌡️\n\n1. Fan müşürü\n2. Fan rölesi ya da sigortası\n3. Fan motoru\n\nFan müşürü, röle ve fan motoru: parcatikla.com\n\nSende hangisi çıkmıştı?\n\n#hararet #fanmüşürü #fanmotoru #otoyedekparça #parçatıkla"
-  },
-  {
-   "tarih": "2026-12-30",
-   "slug": "cam-inmiyor",
-   "baslik": "Cam inmiyor: motor mu, anahtar mı?",
-   "durum": "hazir",
-   "seslendirme": "Elektrikli cam inip kalkmıyor mu? Motor mu bozuk, anahtar mı? Böyle anlarsın. [pause] Düğmeye basınca kapıdan hiç ses gelmiyorsa, önce sigortaya ve cam anahtarına bak. [pause] Ses geliyor ama cam hareket etmiyorsa, sorun cam kaldırma motorunda ya da mekanizmasındadır. [pause] Cam yavaş ve zorlanarak kalkıyorsa, motor yorulmuş ya da fitiller kurumuştur. [pause] Cam kaldırma motoru ve cam anahtarı; Parça Tıkla nokta com'da.",
-   "sablon": {
-    "baslik": "CAM İNMİYOR",
-    "alt": "motor mu, anahtar mı?",
-    "ikon": "cam",
-    "kanca": "böyle anlarsın",
-    "bolumler": [
-     {
-      "baslik": "Hiç ses yoksa",
-      "ikon": "dugme",
-      "vurgu": "kirmizi",
-      "etiket": "sigorta ve cam anahtarı",
-      "metin": "Önce sigortaya ve\ncam anahtarına bak."
-     },
-     {
-      "baslik": "Ses var, cam oynamıyor",
-      "ikon": "disli",
-      "vurgu": "kirmizi",
-      "etiket": "motor ya da mekanizma",
-      "metin": "Sorun cam kaldırma motorunda\nya da mekanizmasında."
-     },
-     {
-      "baslik": "Yavaş ve zorlanıyorsa",
-      "ikon": "cam",
-      "vurgu": "turuncu",
-      "etiket": "motor yorgun, fitil kuru",
-      "metin": "Motor yorulmuş ya da\nfitiller kurumuştur."
-     }
-    ],
-    "kapanis": {
-     "baslik": "Cam inmiyorsa",
-     "maddeler": [
-      "Ses yok: sigorta, anahtar",
-      "Ses var: motor, mekanizma",
-      "Yavaş: motor ya da fitil"
-     ]
-    }
-   },
-   "caption": "Cam inmiyor: motor mu, anahtar mı? 🪟\n\n1. Hiç ses yoksa\n2. Ses var, cam oynamıyor\n3. Yavaş ve zorlanıyorsa\n\nCam kaldırma motoru ve cam anahtarı: parcatikla.com\n\nSeninki ses çıkarıyor mu?\n\n#camkaldırmamotoru #camanahtarı #otoelektrik #otoyedekparça #parçatıkla"
-  },
-  {
-   "tarih": "2027-01-01",
-   "slug": "role-nedir",
-   "baslik": "Röle nedir, ne işe yarar?",
-   "durum": "hazir",
-   "seslendirme": "Arabanda onlarca röle var. Peki bu küçük kutu ne işe yarar? [pause] Röle, elektrikli bir anahtardır. Küçük bir akımla büyük bir akımı açıp kapatır. [pause] Böylece far, korna, fan ve marş gibi yüksek akım çeken parçalar, ince kablolu düğmelerle güvenle çalışır. [pause] Röle bozulursa bağlı olduğu parça hiç çalışmaz, ya da kontak kapalıyken bile çalışmaya devam eder. [pause] Röle çeşitleri; Parça Tıkla nokta com'da.",
-   "sablon": {
-    "baslik": "RÖLE",
-    "alt": "bu küçük kutu ne işe yarar?",
-    "ikon": "role",
-    "kanca": "arabanda onlarcası var",
-    "bolumler": [
-     {
-      "baslik": "Elektrikli bir anahtar",
-      "ikon": "role",
-      "vurgu": "turuncu",
-      "etiket": "küçük akım, büyük akım",
-      "metin": "Küçük bir akımla büyük\nbir akımı açıp kapatır."
-     },
-     {
-      "baslik": "Neden gerekli?",
+      "maddeler": [
+        "Bu lamba aküyü değil,\nşarj sistemini haber verir",
+        "Kayışı ve alternatörü\nkontrol ettir",
+        "Uzun yola çıkma:\nakü yolda bitebilir"
+      ],
+      "tema": "lacivert",
+      "durum": "yayinlandi",
+      "caption": "Akü lambası yandıysa 🔋\n\n1. Bu lamba aküyü değil, şarj sistemini haber verir\n2. Kayışı ve alternatörü kontrol ettir\n3. Uzun yola çıkma: akü yolda bitebilir\n\nAlternatör ve konjektör: parcatikla.com\n\nSenin akü lamban hiç yandı mı?\n\n#akülambası #alternatör #otoyedekparça #parçatıkla",
+      "media_id": "18356798404271446",
+      "story_media_id": "18126493261983921"
+    },
+    {
+      "tarih": "2026-12-17",
+      "slug": "mars-grubu",
+      "tur": "kategori",
+      "kicker": "KATEGORİ",
+      "baslik": "Marş Motoru Grubu",
+      "ikon": "mars",
+      "maddeler": [
+        "Marş motoru",
+        "Marş otomatiği",
+        "Marş kömürü",
+        "Marş dişlisi",
+        "Kollektör",
+        "Marş burçları"
+      ],
+      "tema": "antrasit",
+      "durum": "yayinlandi",
+      "caption": "Marş Motoru Grubu 🔑\n\nBu grupta neler var?\n• Marş motoru\n• Marş otomatiği\n• Marş kömürü\n• Marş dişlisi\n• Kollektör\n• Marş burçları\n\nHepsi parcatikla.com'da.\n\nSende en son hangisi değişti?\n\n#marşmotoru #marşotomatiği #otoyedekparça #parçatıkla",
+      "media_id": "18110387966640300",
+      "story_media_id": "18002276370022621"
+    },
+    {
+      "tarih": "2026-12-19",
+      "slug": "kisa-girerken",
+      "tur": "kontrol",
+      "kicker": "KONTROL LİSTESİ",
+      "baslik": "Kışa girerken\n5 kontrol",
+      "ikon": "kar",
+      "maddeler": [
+        "Akü ve şarj sistemi",
+        "Silecekler ve su fıskiyesi",
+        "Kalorifer ve buğu çözücü",
+        "Farlar ve sis lambaları",
+        "Kızdırma bujileri (dizel)"
+      ],
+      "tema": "lacivert",
+      "durum": "hazir",
+      "caption": "Kışa girerken 5 kontrol ❄️\n\n1. Akü ve şarj sistemi\n2. Silecekler ve su fıskiyesi\n3. Kalorifer ve buğu çözücü\n4. Farlar ve sis lambaları\n5. Kızdırma bujileri (dizel)\n\nKış bakımı için parçalar: parcatikla.com\n\nSen hangisini yaptırdın?\n\n#kışbakımı #arababakımı #otoyedekparça #parçatıkla"
+    },
+    {
+      "tarih": "2026-12-20",
+      "slug": "sis-lambasi",
+      "tur": "ipucu",
+      "kicker": "BİLİYOR MUYDUN?",
+      "baslik": "Sis lambası\nne zaman yakılır?",
+      "ikon": "far",
+      "maddeler": [
+        "Sis, yoğun yağmur\nya da karda",
+        "Görüş açıkken yakma:\nkarşıdan geleni rahatsız eder",
+        "Arka sis lambasını\ngörüş açılınca kapat"
+      ],
+      "tema": "koyu",
+      "durum": "hazir",
+      "caption": "Sis lambası ne zaman yakılır? 🌫️\n\n1. Sis, yoğun yağmur ya da karda\n2. Görüş açıkken yakma: karşıdan geleni rahatsız eder\n3. Arka sis lambasını görüş açılınca kapat\n\nSis lambası ve far çeşitleri: parcatikla.com\n\nSen ne zaman yakıyorsun?\n\n#sislambası #aydınlatma #otoyedekparça #parçatıkla"
+    },
+    {
+      "tarih": "2026-12-22",
+      "slug": "klima-grubu",
+      "tur": "kategori",
+      "kicker": "KATEGORİ",
+      "baslik": "Klima Grubu",
+      "ikon": "kompresor",
+      "maddeler": [
+        "Klima kompresörü",
+        "Kondenser",
+        "Evaporatör",
+        "Drier filtre",
+        "Expansion valf",
+        "Basınç müşürü"
+      ],
+      "tema": "yesil",
+      "durum": "hazir",
+      "caption": "Klima Grubu ❄️\n\nBu grupta neler var?\n• Klima kompresörü\n• Kondenser\n• Evaporatör\n• Drier filtre\n• Expansion valf\n• Basınç müşürü\n\nHepsi parcatikla.com'da.\n\nSende en son hangisi değişti?\n\n#klimakompresörü #otoklima #otoyedekparça #parçatıkla"
+    },
+    {
+      "tarih": "2026-12-24",
+      "slug": "korna-otmuyorsa",
+      "tur": "kontrol",
+      "kicker": "SIRAYLA BAK",
+      "baslik": "Korna ötmüyorsa",
       "ikon": "korna",
-      "vurgu": "yesil",
-      "etiket": "far, korna, fan, marş",
-      "metin": "Yüksek akım çeken parçalar\nince kablolu düğmeyle çalışır."
-     },
-     {
-      "baslik": "Bozulursa",
-      "ikon": "uyari",
-      "vurgu": "kirmizi",
-      "etiket": "hiç çalışmaz ya da hiç durmaz",
-      "metin": "Parça çalışmaz ya da kontak\nkapalıyken bile çalışır."
-     }
-    ],
-    "kapanis": {
-     "baslik": "Röle",
-     "maddeler": [
-      "Elektrikli anahtar",
-      "Düğmeleri ve kabloları korur",
-      "Bozulunca parça çalışmaz"
-     ]
-    }
-   },
-   "caption": "Röle nedir, ne işe yarar? ⚡\n\n1. Elektrikli bir anahtar\n2. Neden gerekli?\n3. Bozulursa\n\nRöle çeşitleri: parcatikla.com\n\nHiç röle değiştirdin mi?\n\n#röle #otoelektrik #arıza #otoyedekparça #parçatıkla"
-  },
-  {
-   "tarih": "2027-01-04",
-   "slug": "silecek-motoru",
-   "baslik": "Silecek motoru arıza belirtileri",
-   "durum": "hazir",
-   "seslendirme": "Yağmurda silecekler yarı yolda mı kalıyor? Silecek motorun sinyal veriyor olabilir. [pause] Bir: Silecekler normalden yavaş çalışıyorsa, motor zayıflamıştır. [pause] İki: Tek kademede çalışıp diğerinde çalışmıyorsa, motorun sargısı ya da silecek kolu anahtarı arızalıdır. [pause] Üç: Kapatınca yerine dönmüyor, camın ortasında kalıyorsa, park kontağı bozulmuştur. [pause] Silecek motoru ve mekanizması; Parça Tıkla nokta com'da.",
-   "sablon": {
-    "baslik": "SİLECEK MOTORU",
-    "alt": "arıza belirtileri",
-    "ikon": "silecek",
-    "kanca": "silecekler yarı yolda mı kalıyor?",
-    "bolumler": [
-     {
-      "baslik": "Yavaş çalışıyorsa",
-      "ikon": "silecek",
-      "vurgu": "turuncu",
-      "etiket": "motor zayıflamış",
-      "metin": "Silecekler normalden\nyavaş çalışır."
-     },
-     {
-      "baslik": "Tek kademe çalışıyorsa",
-      "ikon": "dugme",
-      "vurgu": "kirmizi",
-      "etiket": "sargı ya da kol anahtarı",
-      "metin": "Motorun sargısı ya da\nsilecek kolu anahtarı arızalı."
-     },
-     {
-      "baslik": "Camın ortasında kalıyorsa",
-      "ikon": "silecek",
-      "vurgu": "kirmizi",
-      "etiket": "park kontağı bozuk",
-      "metin": "Kapatınca yerine dönmüyorsa\npark kontağı bozulmuştur."
-     }
-    ],
-    "kapanis": {
-     "baslik": "Silecek motoru",
-     "maddeler": [
-      "Yavaş çalışma",
-      "Tek kademe çalışma",
-      "Yerine dönmeme"
-     ]
-    }
-   },
-   "caption": "Silecek motoru arıza belirtileri 🌧️\n\n1. Yavaş çalışıyorsa\n2. Tek kademe çalışıyorsa\n3. Camın ortasında kalıyorsa\n\nSilecek motoru ve mekanizması: parcatikla.com\n\nSeninkiler yerine dönüyor mu?\n\n#silecekmotoru #silecek #kışbakımı #otoyedekparça #parçatıkla"
-  },
-  {
-   "tarih": "2027-01-06",
-   "slug": "yag-lambasi",
-   "baslik": "Yağ lambası yanarsa: dur",
-   "durum": "hazir",
-   "seslendirme": "Yağ lambası yandı. Devam mı etmeli, durmalı mı? Cevap net: Dur. [pause] Yağ müşürü, motordaki yağ basıncını ölçer. Basınç düşünce lambayı yakar. [pause] Önce motoru durdur ve yağ seviyesine bak. Yağ eksikse tamamla. [pause] Seviye normal ama lamba hâlâ yanıyorsa, müşür arızalı olabilir. Yine de basıncı ölçtürmeden yola çıkma. [pause] Yağ müşürü çeşitleri; Parça Tıkla nokta com'da.",
-   "sablon": {
-    "baslik": "YAĞ LAMBASI YANDI",
-    "alt": "devam mı, dur mu?",
-    "ikon": "yag",
-    "kanca": "cevap net: dur",
-    "bolumler": [
-     {
-      "baslik": "Yağ müşürü ne yapar?",
+      "maddeler": [
+        "Sigorta",
+        "Korna rölesi",
+        "Direksiyondaki korna kontağı",
+        "Kornanın kendisi"
+      ],
+      "tema": "antrasit",
+      "durum": "hazir",
+      "caption": "Korna ötmüyorsa 📣\n\n1. Sigorta\n2. Korna rölesi\n3. Direksiyondaki korna kontağı\n4. Kornanın kendisi\n\nKorna ve röle çeşitleri: parcatikla.com\n\nSenin kornan hiç sustu mu?\n\n#korna #otoelektrik #otoyedekparça #parçatıkla"
+    },
+    {
+      "tarih": "2026-12-26",
+      "slug": "far-bugusu",
+      "tur": "ipucu",
+      "kicker": "BİLİYOR MUYDUN?",
+      "baslik": "Far camı neden\nbuğulanır?",
+      "ikon": "far",
+      "maddeler": [
+        "Havalandırma kanalı\ntıkanmıştır",
+        "Arka kapak ya da conta\nyerine oturmamıştır",
+        "İçinde su birikiyorsa\nfar sızdırıyordur"
+      ],
+      "tema": "lacivert",
+      "durum": "hazir",
+      "caption": "Far camı neden buğulanır? 💧\n\n1. Havalandırma kanalı tıkanmıştır\n2. Arka kapak ya da conta yerine oturmamıştır\n3. İçinde su birikiyorsa far sızdırıyordur\n\nFar ve far camı: parcatikla.com\n\nSenin farların buğu yapıyor mu?\n\n#far #farcamı #otoyedekparça #parçatıkla"
+    },
+    {
+      "tarih": "2026-12-27",
+      "slug": "musur-cesitleri",
+      "tur": "kategori",
+      "kicker": "KATEGORİ",
+      "baslik": "Müşür Çeşitleri",
       "ikon": "musur",
-      "vurgu": "turuncu",
-      "etiket": "yağ basıncını ölçer",
-      "metin": "Basınç düşünce\nlambayı yakar."
-     },
-     {
-      "baslik": "Önce motoru durdur",
-      "ikon": "yag",
-      "vurgu": "kirmizi",
-      "etiket": "yağ seviyesine bak",
-      "metin": "Yağ eksikse tamamla."
-     },
-     {
-      "baslik": "Seviye normalse",
-      "ikon": "uyari",
-      "vurgu": "kirmizi",
-      "etiket": "müşür arızalı olabilir",
-      "metin": "Yine de basıncı ölçtürmeden\nyola çıkma."
-     }
-    ],
-    "kapanis": {
-     "baslik": "Yağ lambası yanarsa",
-     "maddeler": [
-      "Motoru durdur",
-      "Yağ seviyesine bak",
-      "Basıncı ölçtür"
-     ]
+      "maddeler": [
+        "Stop müşürü",
+        "Geri vites müşürü",
+        "Fan müşürü",
+        "Hararet müşürü",
+        "Yağ müşürü",
+        "Fren müşürü"
+      ],
+      "tema": "koyu",
+      "durum": "hazir",
+      "caption": "Müşür Çeşitleri 🔧\n\nBu grupta neler var?\n• Stop müşürü\n• Geri vites müşürü\n• Fan müşürü\n• Hararet müşürü\n• Yağ müşürü\n• Fren müşürü\n\nHepsi parcatikla.com'da.\n\nHangisini en son sen değiştirdin?\n\n#müşür #otoelektrik #otoyedekparça #parçatıkla"
+    },
+    {
+      "tarih": "2026-12-29",
+      "slug": "park-sensoru",
+      "tur": "ipucu",
+      "kicker": "BİLİYOR MUYDUN?",
+      "baslik": "Park sensörü\nsürekli ötüyorsa",
+      "ikon": "park",
+      "maddeler": [
+        "Sensörün üstü kir, kar\nya da buzla kaplıdır",
+        "Sensörlerden biri\narızalıdır",
+        "Dinle: çalışan sensör\nhafif tıkırtı yapar"
+      ],
+      "tema": "antrasit",
+      "durum": "hazir",
+      "caption": "Park sensörü sürekli ötüyorsa 📡\n\n1. Sensörün üstü kir, kar ya da buzla kaplıdır\n2. Sensörlerden biri arızalıdır\n3. Dinle: çalışan sensör hafif tıkırtı yapar\n\nPark sensörü çeşitleri: parcatikla.com\n\nSeninki boş yere ötüyor mu?\n\n#parksensörü #otoaksesuar #otoyedekparça #parçatıkla"
+    },
+    {
+      "tarih": "2026-12-31",
+      "slug": "mutlu-yillar",
+      "tur": "mesaj",
+      "kicker": "",
+      "baslik": "Mutlu Yıllar",
+      "ikon": "agac",
+      "maddeler": [
+        "2027'de yolunuz açık,",
+        "arızanız az olsun."
+      ],
+      "tema": "yesil",
+      "durum": "hazir",
+      "caption": "Mutlu Yıllar 🎄\n\n2027'de yolunuz açık, arızanız az olsun.\n\nparcatikla.com\n\nYeni yılda ilk rotan neresi?\n\n#mutluyıllar #yeniyıl #otoyedekparça #parçatıkla"
+    },
+    {
+      "tarih": "2027-01-02",
+      "slug": "aydinlatma-grubu",
+      "tur": "kategori",
+      "kicker": "KATEGORİ",
+      "baslik": "Aydınlatma",
+      "ikon": "lamba",
+      "maddeler": [
+        "Far",
+        "Far camı",
+        "Stop lambası",
+        "Sinyal lambası",
+        "Sis lambası",
+        "İş makinesi lambaları"
+      ],
+      "tema": "lacivert",
+      "durum": "hazir",
+      "caption": "Aydınlatma 💡\n\nBu grupta neler var?\n• Far\n• Far camı\n• Stop lambası\n• Sinyal lambası\n• Sis lambası\n• İş makinesi lambaları\n\nHepsi parcatikla.com'da.\n\nSende en son hangisi değişti?\n\n#aydınlatma #far #otoyedekparça #parçatıkla"
+    },
+    {
+      "tarih": "2027-01-03",
+      "slug": "kalorifer-isitmiyorsa",
+      "tur": "ipucu",
+      "kicker": "BİLİYOR MUYDUN?",
+      "baslik": "Kalorifer\nısıtmıyorsa",
+      "ikon": "kalorifer",
+      "maddeler": [
+        "Motor suyu\neksik olabilir",
+        "Kalorifer radyatörü\ntıkanmış olabilir",
+        "Termostat açık\nkalmış olabilir"
+      ],
+      "tema": "koyu",
+      "durum": "hazir",
+      "caption": "Kalorifer ısıtmıyorsa 🔥\n\n1. Motor suyu eksik olabilir\n2. Kalorifer radyatörü tıkanmış olabilir\n3. Termostat açık kalmış olabilir\n\nKalorifer radyatörü ve motoru: parcatikla.com\n\nSeninki kaç dakikada ısıtıyor?\n\n#kalorifer #kışbakımı #otoyedekparça #parçatıkla"
+    },
+    {
+      "tarih": "2027-01-05",
+      "slug": "marin-grubu",
+      "tur": "kategori",
+      "kicker": "KATEGORİ",
+      "baslik": "Marin Grubu",
+      "ikon": "tekne",
+      "maddeler": [
+        "Sintine pompası",
+        "Hidrofor",
+        "Şamandıra",
+        "Marin aydınlatma",
+        "Göstergeler",
+        "Irgat ve çapa"
+      ],
+      "tema": "lacivert",
+      "durum": "hazir",
+      "caption": "Marin Grubu ⚓\n\nBu grupta neler var?\n• Sintine pompası\n• Hidrofor\n• Şamandıra\n• Marin aydınlatma\n• Göstergeler\n• Irgat ve çapa\n\nHepsi parcatikla.com'da.\n\nTeknende en son ne değişti?\n\n#marin #tekne #otoyedekparça #parçatıkla"
+    },
+    {
+      "tarih": "2027-01-07",
+      "slug": "silecek-degisimi",
+      "tur": "kontrol",
+      "kicker": "DEĞİŞİM ZAMANI",
+      "baslik": "Silecek şunları\nyapıyorsa",
+      "ikon": "silecek",
+      "maddeler": [
+        "Camda iz bırakıyor",
+        "Atlayarak ya da\nses çıkararak siliyor",
+        "Lastiği çatlamış\nya da sertleşmiş"
+      ],
+      "tema": "antrasit",
+      "durum": "hazir",
+      "caption": "Silecek şunları yapıyorsa 🌧️\n\n1. Camda iz bırakıyor\n2. Atlayarak ya da ses çıkararak siliyor\n3. Lastiği çatlamış ya da sertleşmiş\n\nSilecek çeşitleri: parcatikla.com\n\nSileceklerini en son ne zaman değiştirdin?\n\n#silecek #kışbakımı #otoyedekparça #parçatıkla"
+    },
+    {
+      "tarih": "2027-01-09",
+      "slug": "elektrik-grubu",
+      "tur": "kategori",
+      "kicker": "KATEGORİ",
+      "baslik": "Elektrik Grubu",
+      "ikon": "role",
+      "maddeler": [
+        "Röle",
+        "Korna",
+        "Kontak",
+        "Cam kaldırma motoru",
+        "Silecek motoru",
+        "Kapı kilit motoru"
+      ],
+      "tema": "koyu",
+      "durum": "hazir",
+      "caption": "Elektrik Grubu ⚡\n\nBu grupta neler var?\n• Röle\n• Korna\n• Kontak\n• Cam kaldırma motoru\n• Silecek motoru\n• Kapı kilit motoru\n\nHepsi parcatikla.com'da.\n\nSende en son hangisi değişti?\n\n#otoelektrik #röle #otoyedekparça #parçatıkla"
+    },
+    {
+      "tarih": "2027-01-10",
+      "slug": "stop-lambasi",
+      "tur": "kontrol",
+      "kicker": "SIRAYLA BAK",
+      "baslik": "Stop lambaları\nyanmıyorsa",
+      "ikon": "stop",
+      "maddeler": [
+        "Önce ampullere bak",
+        "Sonra sigortaya",
+        "İkisi de sağlamsa\nfren müşürü"
+      ],
+      "tema": "lacivert",
+      "durum": "hazir",
+      "caption": "Stop lambaları yanmıyorsa 🚨\n\n1. Önce ampullere bak\n2. Sonra sigortaya\n3. İkisi de sağlamsa fren müşürü\n\nStop lambası ve fren müşürü: parcatikla.com\n\nStoplarını en son ne zaman kontrol ettin?\n\n#stoplambası #frenmüşürü #otoyedekparça #parçatıkla"
     }
-   },
-   "caption": "Yağ lambası yanarsa: dur 🛑\n\n1. Yağ müşürü ne yapar?\n2. Önce motoru durdur\n3. Seviye normalse\n\nYağ müşürü çeşitleri: parcatikla.com\n\nYağ lamban hiç yandı mı?\n\n#yağmüşürü #yağlambası #motorbakımı #otoyedekparça #parçatıkla"
-  },
-  {
-   "tarih": "2027-01-08",
-   "slug": "sintine-pompasi",
-   "baslik": "Sintine pompası ve şamandıra nasıl çalışır?",
-   "durum": "hazir",
-   "seslendirme": "Teknende sintine pompası sessizce çalışır. Ama bozulursa, iş ciddileşir. [pause] Sintine pompası, teknenin dibinde biriken suyu dışarı atar. [pause] Şamandıra, su yükselince pompayı kendiliğinden çalıştırır. Sen teknede olmasan bile. [pause] Sezon başında şamandırayı elle kaldır. Pompa çalışmıyorsa sigortaya, kabloya ve pompanın kendisine bak. [pause] Sintine pompası ve şamandıra; Parça Tıkla nokta com'da.",
-   "sablon": {
-    "baslik": "SİNTİNE POMPASI",
-    "alt": "teknenin sessiz bekçisi",
-    "ikon": "tekne",
-    "kanca": "bozulursa iş ciddileşir",
-    "bolumler": [
-     {
-      "baslik": "Biriken suyu dışarı atar",
-      "ikon": "pompa",
-      "vurgu": "turuncu",
-      "etiket": "sintine pompası",
-      "metin": "Teknenin dibinde biriken\nsuyu dışarı atar."
-     },
-     {
-      "baslik": "Şamandıra pompayı çalıştırır",
-      "ikon": "samandira",
-      "vurgu": "yesil",
-      "etiket": "sen teknede olmasan bile",
-      "metin": "Su yükselince pompa\nkendiliğinden devreye girer."
-     },
-     {
-      "baslik": "Sezon başında dene",
-      "ikon": "sigorta",
-      "vurgu": "kirmizi",
-      "etiket": "sigorta, kablo, pompa",
-      "metin": "Şamandırayı elle kaldır;\nçalışmıyorsa sırayla bak."
-     }
-    ],
-    "kapanis": {
-     "baslik": "Sintine kontrolü",
-     "maddeler": [
-      "Şamandırayı elle kaldır",
-      "Sigorta ve kabloya bak",
-      "Pompayı dene"
-     ]
-    }
-   },
-   "caption": "Sintine pompası ve şamandıra nasıl çalışır? ⛵\n\n1. Biriken suyu dışarı atar\n2. Şamandıra pompayı çalıştırır\n3. Sezon başında dene\n\nSintine pompası ve şamandıra: parcatikla.com\n\nSezon başında kontrol ediyor musun?\n\n#sintinepompası #marin #tekne #otoyedekparça #parçatıkla"
-  }
- ],
- "konu_havuzu": [
-  "Konjektör bozulursa ne olur? (alternatör grubu)",
-  "Diyot tablası ne işe yarar?",
-  "Marş otomatiği nasıl çalışır?",
-  "Klima soğutmuyor: kompresör mü, gaz mı, kondenser mi?",
-  "Kurutucu filtre (drier) neden değişir?",
-  "Hararet müşürü ve fan müşürü: fan neden devreye girmiyor?",
-  "Yağ müşürü lambası yanarsa ne yapmalı?",
-  "Fren müşürü bozulursa stop lambaları",
-  "Ateşleme bujisi ne zaman değişir? Bujinin rengi ne söyler?",
-  "Kalorifer ısıtmıyor: radyatör mü, motor mu, rezistans mı?",
-  "Fan rezistansı: kalorifer neden sadece son kademede çalışır?",
-  "Cam kaldırma motoru mu, anahtarı mı?",
-  "Silecek motoru ve mekanizması arıza belirtileri",
-  "Röle nedir, nasıl test edilir?",
-  "Korna neden ötmez?",
-  "Far buğulanması ve far camı",
-  "Sis lambası ne zaman kullanılır?",
-  "Park sensörü nasıl çalışır?",
-  "Motor radyatörü tıkanma belirtileri",
-  "Marin: sintine pompası ve şamandıra nasıl çalışır?",
-  "Marin akü ile oto aküsünün farkı",
-  "Marin: hidrofor neden sürekli devreye girer?",
-  "Akü: Ah ve CCA ne demek?"
- ],
- "gorseller": [
-  {
-   "tarih": "2026-12-13",
-   "slug": "alternator-grubu",
-   "tur": "kategori",
-   "kicker": "KATEGORİ",
-   "baslik": "Alternatör Grubu",
-   "ikon": "alternator",
-   "maddeler": [
-    "Alternatör",
-    "Konjektör",
-    "Diyot tablası",
-    "Rotor",
-    "Statör",
-    "Kasnak",
-    "Kömür ve yuvası"
-   ],
-   "tema": "koyu",
-   "durum": "yayinlandi",
-   "media_id": "18108088496645383",
-   "story_media_id": "17959100913286438",
-   "caption": "Alternatör Grubu 🔧\n\nBu grupta neler var?\n• Alternatör\n• Konjektör\n• Diyot tablası\n• Rotor\n• Statör\n• Kasnak\n• Kömür ve yuvası\n\nHepsi parcatikla.com'da.\n\nSende en son hangisi değişti?\n\n#alternatör #şarjdinamosu #otoyedekparça #parçatıkla"
-  },
-  {
-   "tarih": "2026-12-15",
-   "slug": "aku-lambasi",
-   "tur": "ipucu",
-   "kicker": "BİLİYOR MUYDUN?",
-   "baslik": "Akü lambası yandıysa",
-   "ikon": "aku",
-   "maddeler": [
-    "Bu lamba aküyü değil,\nşarj sistemini haber verir",
-    "Kayışı ve alternatörü\nkontrol ettir",
-    "Uzun yola çıkma:\nakü yolda bitebilir"
-   ],
-   "tema": "lacivert",
-   "durum": "yayinlandi",
-   "caption": "Akü lambası yandıysa 🔋\n\n1. Bu lamba aküyü değil, şarj sistemini haber verir\n2. Kayışı ve alternatörü kontrol ettir\n3. Uzun yola çıkma: akü yolda bitebilir\n\nAlternatör ve konjektör: parcatikla.com\n\nSenin akü lamban hiç yandı mı?\n\n#akülambası #alternatör #otoyedekparça #parçatıkla",
-   "media_id": "18356798404271446",
-   "story_media_id": "18126493261983921"
-  },
-  {
-   "tarih": "2026-12-17",
-   "slug": "mars-grubu",
-   "tur": "kategori",
-   "kicker": "KATEGORİ",
-   "baslik": "Marş Motoru Grubu",
-   "ikon": "mars",
-   "maddeler": [
-    "Marş motoru",
-    "Marş otomatiği",
-    "Marş kömürü",
-    "Marş dişlisi",
-    "Kollektör",
-    "Marş burçları"
-   ],
-   "tema": "antrasit",
-   "durum": "hazir",
-   "caption": "Marş Motoru Grubu 🔑\n\nBu grupta neler var?\n• Marş motoru\n• Marş otomatiği\n• Marş kömürü\n• Marş dişlisi\n• Kollektör\n• Marş burçları\n\nHepsi parcatikla.com'da.\n\nSende en son hangisi değişti?\n\n#marşmotoru #marşotomatiği #otoyedekparça #parçatıkla"
-  },
-  {
-   "tarih": "2026-12-19",
-   "slug": "kisa-girerken",
-   "tur": "kontrol",
-   "kicker": "KONTROL LİSTESİ",
-   "baslik": "Kışa girerken\n5 kontrol",
-   "ikon": "kar",
-   "maddeler": [
-    "Akü ve şarj sistemi",
-    "Silecekler ve su fıskiyesi",
-    "Kalorifer ve buğu çözücü",
-    "Farlar ve sis lambaları",
-    "Kızdırma bujileri (dizel)"
-   ],
-   "tema": "lacivert",
-   "durum": "hazir",
-   "caption": "Kışa girerken 5 kontrol ❄️\n\n1. Akü ve şarj sistemi\n2. Silecekler ve su fıskiyesi\n3. Kalorifer ve buğu çözücü\n4. Farlar ve sis lambaları\n5. Kızdırma bujileri (dizel)\n\nKış bakımı için parçalar: parcatikla.com\n\nSen hangisini yaptırdın?\n\n#kışbakımı #arababakımı #otoyedekparça #parçatıkla"
-  },
-  {
-   "tarih": "2026-12-20",
-   "slug": "sis-lambasi",
-   "tur": "ipucu",
-   "kicker": "BİLİYOR MUYDUN?",
-   "baslik": "Sis lambası\nne zaman yakılır?",
-   "ikon": "far",
-   "maddeler": [
-    "Sis, yoğun yağmur\nya da karda",
-    "Görüş açıkken yakma:\nkarşıdan geleni rahatsız eder",
-    "Arka sis lambasını\ngörüş açılınca kapat"
-   ],
-   "tema": "koyu",
-   "durum": "hazir",
-   "caption": "Sis lambası ne zaman yakılır? 🌫️\n\n1. Sis, yoğun yağmur ya da karda\n2. Görüş açıkken yakma: karşıdan geleni rahatsız eder\n3. Arka sis lambasını görüş açılınca kapat\n\nSis lambası ve far çeşitleri: parcatikla.com\n\nSen ne zaman yakıyorsun?\n\n#sislambası #aydınlatma #otoyedekparça #parçatıkla"
-  },
-  {
-   "tarih": "2026-12-22",
-   "slug": "klima-grubu",
-   "tur": "kategori",
-   "kicker": "KATEGORİ",
-   "baslik": "Klima Grubu",
-   "ikon": "kompresor",
-   "maddeler": [
-    "Klima kompresörü",
-    "Kondenser",
-    "Evaporatör",
-    "Drier filtre",
-    "Expansion valf",
-    "Basınç müşürü"
-   ],
-   "tema": "yesil",
-   "durum": "hazir",
-   "caption": "Klima Grubu ❄️\n\nBu grupta neler var?\n• Klima kompresörü\n• Kondenser\n• Evaporatör\n• Drier filtre\n• Expansion valf\n• Basınç müşürü\n\nHepsi parcatikla.com'da.\n\nSende en son hangisi değişti?\n\n#klimakompresörü #otoklima #otoyedekparça #parçatıkla"
-  },
-  {
-   "tarih": "2026-12-24",
-   "slug": "korna-otmuyorsa",
-   "tur": "kontrol",
-   "kicker": "SIRAYLA BAK",
-   "baslik": "Korna ötmüyorsa",
-   "ikon": "korna",
-   "maddeler": [
-    "Sigorta",
-    "Korna rölesi",
-    "Direksiyondaki korna kontağı",
-    "Kornanın kendisi"
-   ],
-   "tema": "antrasit",
-   "durum": "hazir",
-   "caption": "Korna ötmüyorsa 📣\n\n1. Sigorta\n2. Korna rölesi\n3. Direksiyondaki korna kontağı\n4. Kornanın kendisi\n\nKorna ve röle çeşitleri: parcatikla.com\n\nSenin kornan hiç sustu mu?\n\n#korna #otoelektrik #otoyedekparça #parçatıkla"
-  },
-  {
-   "tarih": "2026-12-26",
-   "slug": "far-bugusu",
-   "tur": "ipucu",
-   "kicker": "BİLİYOR MUYDUN?",
-   "baslik": "Far camı neden\nbuğulanır?",
-   "ikon": "far",
-   "maddeler": [
-    "Havalandırma kanalı\ntıkanmıştır",
-    "Arka kapak ya da conta\nyerine oturmamıştır",
-    "İçinde su birikiyorsa\nfar sızdırıyordur"
-   ],
-   "tema": "lacivert",
-   "durum": "hazir",
-   "caption": "Far camı neden buğulanır? 💧\n\n1. Havalandırma kanalı tıkanmıştır\n2. Arka kapak ya da conta yerine oturmamıştır\n3. İçinde su birikiyorsa far sızdırıyordur\n\nFar ve far camı: parcatikla.com\n\nSenin farların buğu yapıyor mu?\n\n#far #farcamı #otoyedekparça #parçatıkla"
-  },
-  {
-   "tarih": "2026-12-27",
-   "slug": "musur-cesitleri",
-   "tur": "kategori",
-   "kicker": "KATEGORİ",
-   "baslik": "Müşür Çeşitleri",
-   "ikon": "musur",
-   "maddeler": [
-    "Stop müşürü",
-    "Geri vites müşürü",
-    "Fan müşürü",
-    "Hararet müşürü",
-    "Yağ müşürü",
-    "Fren müşürü"
-   ],
-   "tema": "koyu",
-   "durum": "hazir",
-   "caption": "Müşür Çeşitleri 🔧\n\nBu grupta neler var?\n• Stop müşürü\n• Geri vites müşürü\n• Fan müşürü\n• Hararet müşürü\n• Yağ müşürü\n• Fren müşürü\n\nHepsi parcatikla.com'da.\n\nHangisini en son sen değiştirdin?\n\n#müşür #otoelektrik #otoyedekparça #parçatıkla"
-  },
-  {
-   "tarih": "2026-12-29",
-   "slug": "park-sensoru",
-   "tur": "ipucu",
-   "kicker": "BİLİYOR MUYDUN?",
-   "baslik": "Park sensörü\nsürekli ötüyorsa",
-   "ikon": "park",
-   "maddeler": [
-    "Sensörün üstü kir, kar\nya da buzla kaplıdır",
-    "Sensörlerden biri\narızalıdır",
-    "Dinle: çalışan sensör\nhafif tıkırtı yapar"
-   ],
-   "tema": "antrasit",
-   "durum": "hazir",
-   "caption": "Park sensörü sürekli ötüyorsa 📡\n\n1. Sensörün üstü kir, kar ya da buzla kaplıdır\n2. Sensörlerden biri arızalıdır\n3. Dinle: çalışan sensör hafif tıkırtı yapar\n\nPark sensörü çeşitleri: parcatikla.com\n\nSeninki boş yere ötüyor mu?\n\n#parksensörü #otoaksesuar #otoyedekparça #parçatıkla"
-  },
-  {
-   "tarih": "2026-12-31",
-   "slug": "mutlu-yillar",
-   "tur": "mesaj",
-   "kicker": "",
-   "baslik": "Mutlu Yıllar",
-   "ikon": "agac",
-   "maddeler": [
-    "2027'de yolunuz açık,",
-    "arızanız az olsun."
-   ],
-   "tema": "yesil",
-   "durum": "hazir",
-   "caption": "Mutlu Yıllar 🎄\n\n2027'de yolunuz açık, arızanız az olsun.\n\nparcatikla.com\n\nYeni yılda ilk rotan neresi?\n\n#mutluyıllar #yeniyıl #otoyedekparça #parçatıkla"
-  },
-  {
-   "tarih": "2027-01-02",
-   "slug": "aydinlatma-grubu",
-   "tur": "kategori",
-   "kicker": "KATEGORİ",
-   "baslik": "Aydınlatma",
-   "ikon": "lamba",
-   "maddeler": [
-    "Far",
-    "Far camı",
-    "Stop lambası",
-    "Sinyal lambası",
-    "Sis lambası",
-    "İş makinesi lambaları"
-   ],
-   "tema": "lacivert",
-   "durum": "hazir",
-   "caption": "Aydınlatma 💡\n\nBu grupta neler var?\n• Far\n• Far camı\n• Stop lambası\n• Sinyal lambası\n• Sis lambası\n• İş makinesi lambaları\n\nHepsi parcatikla.com'da.\n\nSende en son hangisi değişti?\n\n#aydınlatma #far #otoyedekparça #parçatıkla"
-  },
-  {
-   "tarih": "2027-01-03",
-   "slug": "kalorifer-isitmiyorsa",
-   "tur": "ipucu",
-   "kicker": "BİLİYOR MUYDUN?",
-   "baslik": "Kalorifer\nısıtmıyorsa",
-   "ikon": "kalorifer",
-   "maddeler": [
-    "Motor suyu\neksik olabilir",
-    "Kalorifer radyatörü\ntıkanmış olabilir",
-    "Termostat açık\nkalmış olabilir"
-   ],
-   "tema": "koyu",
-   "durum": "hazir",
-   "caption": "Kalorifer ısıtmıyorsa 🔥\n\n1. Motor suyu eksik olabilir\n2. Kalorifer radyatörü tıkanmış olabilir\n3. Termostat açık kalmış olabilir\n\nKalorifer radyatörü ve motoru: parcatikla.com\n\nSeninki kaç dakikada ısıtıyor?\n\n#kalorifer #kışbakımı #otoyedekparça #parçatıkla"
-  },
-  {
-   "tarih": "2027-01-05",
-   "slug": "marin-grubu",
-   "tur": "kategori",
-   "kicker": "KATEGORİ",
-   "baslik": "Marin Grubu",
-   "ikon": "tekne",
-   "maddeler": [
-    "Sintine pompası",
-    "Hidrofor",
-    "Şamandıra",
-    "Marin aydınlatma",
-    "Göstergeler",
-    "Irgat ve çapa"
-   ],
-   "tema": "lacivert",
-   "durum": "hazir",
-   "caption": "Marin Grubu ⚓\n\nBu grupta neler var?\n• Sintine pompası\n• Hidrofor\n• Şamandıra\n• Marin aydınlatma\n• Göstergeler\n• Irgat ve çapa\n\nHepsi parcatikla.com'da.\n\nTeknende en son ne değişti?\n\n#marin #tekne #otoyedekparça #parçatıkla"
-  },
-  {
-   "tarih": "2027-01-07",
-   "slug": "silecek-degisimi",
-   "tur": "kontrol",
-   "kicker": "DEĞİŞİM ZAMANI",
-   "baslik": "Silecek şunları\nyapıyorsa",
-   "ikon": "silecek",
-   "maddeler": [
-    "Camda iz bırakıyor",
-    "Atlayarak ya da\nses çıkararak siliyor",
-    "Lastiği çatlamış\nya da sertleşmiş"
-   ],
-   "tema": "antrasit",
-   "durum": "hazir",
-   "caption": "Silecek şunları yapıyorsa 🌧️\n\n1. Camda iz bırakıyor\n2. Atlayarak ya da ses çıkararak siliyor\n3. Lastiği çatlamış ya da sertleşmiş\n\nSilecek çeşitleri: parcatikla.com\n\nSileceklerini en son ne zaman değiştirdin?\n\n#silecek #kışbakımı #otoyedekparça #parçatıkla"
-  },
-  {
-   "tarih": "2027-01-09",
-   "slug": "elektrik-grubu",
-   "tur": "kategori",
-   "kicker": "KATEGORİ",
-   "baslik": "Elektrik Grubu",
-   "ikon": "role",
-   "maddeler": [
-    "Röle",
-    "Korna",
-    "Kontak",
-    "Cam kaldırma motoru",
-    "Silecek motoru",
-    "Kapı kilit motoru"
-   ],
-   "tema": "koyu",
-   "durum": "hazir",
-   "caption": "Elektrik Grubu ⚡\n\nBu grupta neler var?\n• Röle\n• Korna\n• Kontak\n• Cam kaldırma motoru\n• Silecek motoru\n• Kapı kilit motoru\n\nHepsi parcatikla.com'da.\n\nSende en son hangisi değişti?\n\n#otoelektrik #röle #otoyedekparça #parçatıkla"
-  },
-  {
-   "tarih": "2027-01-10",
-   "slug": "stop-lambasi",
-   "tur": "kontrol",
-   "kicker": "SIRAYLA BAK",
-   "baslik": "Stop lambaları\nyanmıyorsa",
-   "ikon": "stop",
-   "maddeler": [
-    "Önce ampullere bak",
-    "Sonra sigortaya",
-    "İkisi de sağlamsa\nfren müşürü"
-   ],
-   "tema": "lacivert",
-   "durum": "hazir",
-   "caption": "Stop lambaları yanmıyorsa 🚨\n\n1. Önce ampullere bak\n2. Sonra sigortaya\n3. İkisi de sağlamsa fren müşürü\n\nStop lambası ve fren müşürü: parcatikla.com\n\nStoplarını en son ne zaman kontrol ettin?\n\n#stoplambası #frenmüşürü #otoyedekparça #parçatıkla"
-  }
- ]
+  ]
 }
