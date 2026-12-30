@@ -240,7 +240,9 @@
    "tarih": "2026-12-30",
    "slug": "cam-inmiyor",
    "baslik": "Cam inmiyor: motor mu, anahtar mı?",
-   "durum": "hazir",
+   "durum": "yayinlandi",
+   "media_id": "18663688339018311",
+   "story_media_id": "17997609215888516",
    "seslendirme": "Elektrikli cam inip kalkmıyor mu? Motor mu bozuk, anahtar mı? Böyle anlarsın. [pause] Düğmeye basınca kapıdan hiç ses gelmiyorsa, önce sigortaya ve cam anahtarına bak. [pause] Ses geliyor ama cam hareket etmiyorsa, sorun cam kaldırma motorunda ya da mekanizmasındadır. [pause] Cam yavaş ve zorlanarak kalkıyorsa, motor yorulmuş ya da fitiller kurumuştur. [pause] Cam kaldırma motoru ve cam anahtarı; Parça Tıkla nokta com'da.",
    "sablon": {
     "baslik": "CAM İNMİYOR",
